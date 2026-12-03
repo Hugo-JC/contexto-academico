@@ -1,58 +1,41 @@
 # Contexto Académico
 
-> Um contexto operacional, modular e multiplataforma para ajudar estudantes a planear, investigar, escrever, formatar e rever documentos escolares e técnicos.
+> Contexto operacional para criar, investigar, escrever, formatar e rever documentos escolares e técnicos com IA.
 
-[![Licença CC BY-NC-SA 4.0](https://img.shields.io/badge/licen%C3%A7a-CC%20BY--NC--SA%204.0-blue.svg)](LICENSE)
-[![Idioma](https://img.shields.io/badge/idioma-portugu%C3%AAs%20adapt%C3%A1vel-7b61ff.svg)](REGRAS_DE_IDIOMA.md)
-[![Sa%C3%ADda padr%C3%A3o](https://img.shields.io/badge/sa%C3%ADda-Word%20%2F%20DOCX-2b579a.svg)](SAIDAS/WORD.md)
+O **Contexto Académico** apoia sobretudo alunos do ensino médio/secundário em Angola, mas adapta-se ao Brasil, Portugal e outros contextos de língua portuguesa. Inclui um sistema editorial explícito para que o documento não seja apenas correto: deve ser legível, respirado, consistente e fácil de defender.
 
-## O que é
+## O que foi melhorado na versão 0.2
 
-O **Contexto Académico** não é um gerador de trabalhos pronto a entregar. É uma camada de contexto para agentes de IA que orienta um processo completo: compreender o enunciado, perguntar o que falta, investigar com prioridade nacional, construir uma estrutura, redigir com linguagem adequada, manter consistência visual e fazer uma revisão que o aluno consegue explicar.
+- separação obrigatória entre capa institucional e folha dos integrantes;
+- arquitetura de páginas pré-textuais;
+- espaçamento vertical com variáveis e propriedades do Word;
+- regras contra títulos colados ao conteúdo, linhas órfãs e uso de Enters para paginação;
+- módulo dedicado a tabelas e figuras;
+- tabelas com cabeçalhos, unidades, fontes, alinhamento e repetição de cabeçalho;
+- checklist visual mais exigente;
+- instruções Word mais operacionais.
 
-Foi pensado principalmente para o ensino médio/secundário em Angola, mas é adaptável a estudantes do Brasil, de Portugal e de outros países de língua portuguesa. Também inclui regras específicas para relatórios e projetos de engenharia.
+## Começar
 
-## Começar em dois minutos
+1. Anexa [`CONTEXTO_PRINCIPAL.md`](CONTEXTO_PRINCIPAL.md) ao agente.
+2. Para documentos com apresentação visual, anexa também [`FORMATACAO/ESTRUTURA_DOCUMENTO.md`](FORMATACAO/ESTRUTURA_DOCUMENTO.md) e [`FORMATACAO/VARIAVEIS_TIPOGRAFICAS.yaml`](FORMATACAO/VARIAVEIS_TIPOGRAFICAS.yaml).
+3. Para tabelas, anexa [`MODULOS/TABELAS_E_FIGURAS.md`](MODULOS/TABELAS_E_FIGURAS.md).
+4. Preenche [`MODELOS/BRIEFING_DO_TRABALHO.md`](MODELOS/BRIEFING_DO_TRABALHO.md).
+5. Pede primeiro **modo: enquadramento** e depois **modo: planeamento**.
 
-1. Abra [`CONTEXTO_PRINCIPAL.md`](CONTEXTO_PRINCIPAL.md).
-2. Anexe esse ficheiro ao Gemini ou a outro agente, ou copie o seu conteúdo para o contexto inicial.
-3. Preencha [`MODELOS/BRIEFING_DO_TRABALHO.md`](MODELOS/BRIEFING_DO_TRABALHO.md).
-4. Envie primeiro o enunciado e peça **modo: enquadramento**.
-5. Só depois avance para planeamento, investigação, redação e revisão.
+## Princípio editorial central
 
-Prompt inicial recomendado:
+> Um documento escolar deve ter uma arquitetura visível: capa limpa, identificação separada, conteúdo com hierarquia, espaço suficiente entre blocos e tabelas que ajudam a pensar — não apenas tabelas que ocupam espaço.
 
-> Usa o `CONTEXTO_PRINCIPAL.md` como manual de trabalho. Vou fornecer um briefing e o enunciado. Não redijas o documento completo ainda: começa por identificar o país, o nível, os critérios, as lacunas e uma estrutura proposta.
+## Regras de prioridade
 
-## Princípios
+As instruções do professor vencem as predefinições do repositório. Fontes devem ser pesquisadas e verificadas separadamente. A escrita natural vem de contexto real, compreensão e revisão, não de erros artificiais.
 
-- As instruções do professor têm prioridade.
-- A investigação depende do país e do tipo de afirmação.
-- Fontes nacionais são priorizadas em temas nacionais; fontes internacionais complementam.
-- Conteúdo rico não significa texto longo: cada parágrafo deve cumprir uma função.
-- A naturalidade vem de contexto real, compreensão e revisão, não de erros artificiais.
-- A IA não inventa fontes, dados, experiências, resultados ou participação dos alunos.
-- Word é a saída editável por defeito; PDF é uma opção de entrega.
-- O documento final deve ser defensável oralmente pelo grupo.
+## Mapa
 
-## Mapa do repositório
-
-| Caminho | Função |
-|---|---|
-| `CONTEXTO_PRINCIPAL.md` | Manual curto para anexar a uma IA |
-| `COMO_UTILIZAR.md` | Fluxo de utilização e prompts |
-| `REGRAS_DE_INVESTIGACAO.md` | País, fontes, evidência e citações |
-| `REGRAS_DE_ESCRITA.md` | Riqueza, concisão e naturalidade |
-| `FORMATACAO/` | Variáveis e perfis visuais para Word |
-| `MODULOS/` | Procedimentos especializados |
-| `MODELOS/` | Formulários e checklists reutilizáveis |
-| `EXEMPLOS/` | Demonstrações de fluxo |
-| `SAIDAS/` | Orientações para Word, PDF, Docs, Markdown e LaTeX |
-
-## Estado do projeto
-
-Versão inicial funcional: contexto modular, orientado para utilização imediata e para evolução através de testes reais. As regras devem ser ajustadas quando uma escola, professor ou instituição fornecer normas próprias.
-
-## Licença
-
-O texto é disponibilizado sob [CC BY-NC-SA 4.0](LICENSE): podes adaptar e partilhar com atribuição, sem uso comercial, mantendo a mesma licença.
+- [`CONTEXTO_PRINCIPAL.md`](CONTEXTO_PRINCIPAL.md) — protocolo de comportamento;
+- [`FORMATACAO/ESTRUTURA_DOCUMENTO.md`](FORMATACAO/ESTRUTURA_DOCUMENTO.md) — sequência física e ritmo;
+- [`FORMATACAO/VARIAVEIS_TIPOGRAFICAS.yaml`](FORMATACAO/VARIAVEIS_TIPOGRAFICAS.yaml) — sistema visual;
+- [`MODULOS/TABELAS_E_FIGURAS.md`](MODULOS/TABELAS_E_FIGURAS.md) — composição de tabelas;
+- [`SAIDAS/WORD.md`](SAIDAS/WORD.md) — aplicação no Word;
+- [`MODELOS/CHECKLIST_FINAL.md`](MODELOS/CHECKLIST_FINAL.md) — auditoria.

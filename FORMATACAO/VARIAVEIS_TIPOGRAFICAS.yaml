@@ -3,6 +3,7 @@ unidade: pt
 pagina:
   tamanho: A4
   margens_cm: {superior: 2.5, inferior: 2.5, esquerda: 3.0, direita: 2.0}
+  regra: "Manter margens constantes; usar orientação horizontal apenas para tabelas/figuras que o exijam."
 texto:
   fonte: Aptos
   tamanho: 11
@@ -11,23 +12,72 @@ texto:
   alinhamento: justificado
   entrelinha: 1.15
   espaco_depois: 6
+  recuo_primeira_linha_cm: 0
+  hifenizacao: desativada_por_padrao
 hierarquia:
-  titulo_documento: {tamanho: 20, peso: 700}
-  h1: {tamanho: 16, peso: 700, espaco_antes: 18, espaco_depois: 8}
-  h2: {tamanho: 13, peso: 700, espaco_antes: 14, espaco_depois: 6}
-  h3: {tamanho: 11, peso: 700, espaco_antes: 10, espaco_depois: 4}
-  legenda: {tamanho: 9, peso: 400}
+  titulo_documento: {tamanho: 20, peso: 700, alinhamento: centrado}
+  subtitulo: {tamanho: 13, peso: 400, alinhamento: centrado}
+  h1: {tamanho: 16, peso: 700, espaco_antes: 24, espaco_depois: 10, pagina_nova: sim}
+  h2: {tamanho: 13, peso: 700, espaco_antes: 18, espaco_depois: 8, manter_com_proximo: sim}
+  h3: {tamanho: 11, peso: 700, espaco_antes: 12, espaco_depois: 6, manter_com_proximo: sim}
+  legenda: {tamanho: 9, peso: 400, entrelinha: 1.0}
+  nota: {tamanho: 9, peso: 400, entrelinha: 1.0}
   cabecalho_rodape: {tamanho: 9, peso: 400}
+composicao:
+  espaco_titulo_conteudo_pt: 10
+  espaco_subtitulo_conteudo_pt: 8
+  espaco_entre_blocos_pt: 12
+  evitar_linhas_viuvas: sim
+  evitar_linhas_orfas: sim
+  manter_titulo_com_proximo_paragrafo: sim
+  nao_usar_linhas_vazias_para_paginacao: sim
+  quebra_antes_de_h1: sim
+  alinhamento_vertical_capa: centro_aproximado
+capa:
+  pagina_exclusiva: sim
+  incluir_integrantes: nao
+  incluir_instituicao: sim
+  incluir_disciplina_ou_curso: sim
+  incluir_titulo: sim
+  incluir_subtitulo: opcional
+  incluir_local_data: sim
+folha_integrantes:
+  pagina_exclusiva: sim
+  incluir_titulo_do_trabalho: sim
+  incluir_turma_classe: sim
+  incluir_professor: sim
+  incluir_tabela_integrantes: sim
+  colunas_preferidas: [numero, nome, numero_estudante, funcao]
+  nota: "Eliminar colunas que não sejam necessárias; não inventar números de estudante."
+pre_textuais:
+  indice: automatico
+  lista_figuras: condicional
+  lista_tabelas: condicional
+  resumo: condicional
+  cada_elemento_em_pagina_propria: sim
 tabelas:
   fonte: Aptos
-  tamanho: 9
+  tamanho: 9.5
+  minimo_legivel: 9
   cabecalho_peso: 700
+  cabecalho_fundo: "#E9EEF5"
+  cabecalho_cor: "#172B4D"
   borda_pt: 0.5
-  preenchimento_cm: 0.12
+  borda_interior_pt: 0.25
+  preenchimento_vertical_pt: 5
+  preenchimento_horizontal_pt: 6
+  repetir_linha_cabecalho: sim
+  nao_dividir_linha: sim
+  titulo_posicao: acima
+  fonte_posicao: abaixo
+  alinhamento_texto: esquerda
+  alinhamento_numeros: direita
+  alinhamento_categorias: esquerda
 figuras:
-  largura_maxima: 0.95
+  largura_maxima: 0.92
   legenda_posicao: abaixo
   numeracao: sequencial
+  fonte_posicao: abaixo_da_legenda
 codigo:
   fonte: Consolas
   tamanho: 9
@@ -36,3 +86,5 @@ regras:
   - "As instruções do professor substituem estas variáveis."
   - "Não misturar estilos sem uma razão funcional."
   - "Definir a variável antes de a aplicar ao documento."
+  - "Espaçamento é estrutural: não simular separação com linhas vazias."
+  - "Uma tabela deve melhorar a comparação, não apenas decorar a página."
