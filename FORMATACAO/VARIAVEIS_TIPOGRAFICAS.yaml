@@ -4,28 +4,35 @@ pagina:
   tamanho: A4
   margens_cm: {superior: 2.5, inferior: 2.5, esquerda: 3.0, direita: 2.0}
   regra: "Manter margens constantes; usar orientação horizontal apenas para tabelas/figuras que o exijam."
+escala_tipografica:
+  nota: "A hierarquia deve ser visível por tamanho/peso/posição mesmo a preto e branco."
+  titulo_documento: {tamanho: 18, peso: 700, entrelinha: 1.10}
+  titulo_secao_h1: {tamanho: 15, peso: 700, entrelinha: 1.15}
+  subtitulo_h2: {tamanho: 12.5, peso: 600, entrelinha: 1.20}
+  subtitulo_h3: {tamanho: 11.5, peso: 600, entrelinha: 1.20}
+  conteudo_corpo: {tamanho: 11, peso: 400, entrelinha: 1.25}
+  nota_legenda: {tamanho: 9.5, peso: 400, entrelinha: 1.10}
 texto:
   fonte: Aptos
   tamanho: 11
   peso: 400
   cor: "#202124"
   alinhamento: justificado
-  entrelinha: 1.15
-  espaco_depois: 6
+  entrelinha: 1.25
+  espaco_depois: 7
   recuo_primeira_linha_cm: 0
   hifenizacao: desativada_por_padrao
 hierarquia:
-  titulo_documento: {tamanho: 20, peso: 700, alinhamento: centrado}
-  subtitulo: {tamanho: 13, peso: 400, alinhamento: centrado}
-  h1: {tamanho: 16, peso: 700, espaco_antes: 24, espaco_depois: 10, pagina_nova: sim}
-  h2: {tamanho: 13, peso: 700, espaco_antes: 18, espaco_depois: 8, manter_com_proximo: sim}
-  h3: {tamanho: 11, peso: 700, espaco_antes: 12, espaco_depois: 6, manter_com_proximo: sim}
-  legenda: {tamanho: 9, peso: 400, entrelinha: 1.0}
-  nota: {tamanho: 9, peso: 400, entrelinha: 1.0}
+  titulo_documento: {tamanho: 18, peso: 700, alinhamento: centrado, pagina_nova: sim}
+  h1: {tamanho: 15, peso: 700, espaco_antes: 24, espaco_depois: 10, pagina_nova: sim, manter_com_proximo: sim}
+  h2: {tamanho: 12.5, peso: 600, espaco_antes: 16, espaco_depois: 7, manter_com_proximo: sim}
+  h3: {tamanho: 11.5, peso: 600, espaco_antes: 12, espaco_depois: 6, manter_com_proximo: sim}
+  legenda: {tamanho: 9.5, peso: 400, entrelinha: 1.10}
+  nota: {tamanho: 9.5, peso: 400, entrelinha: 1.10}
   cabecalho_rodape: {tamanho: 9, peso: 400}
 composicao:
   espaco_titulo_conteudo_pt: 10
-  espaco_subtitulo_conteudo_pt: 8
+  espaco_subtitulo_conteudo_pt: 7
   espaco_entre_blocos_pt: 12
   evitar_linhas_viuvas: sim
   evitar_linhas_orfas: sim
@@ -47,8 +54,10 @@ folha_integrantes:
   incluir_turma_classe: sim
   incluir_professor: sim
   incluir_tabela_integrantes: sim
-  colunas_preferidas: [numero, nome, numero_estudante, funcao]
-  nota: "Eliminar colunas que não sejam necessárias; não inventar números de estudante."
+  tabela_vertical_preferida: sim
+  colunas_preferidas: [numero, nome, numero_estudante, funcao, nota_individual]
+  largura_cm_orientativa: {numero: 0.7, nome: 4.4, numero_estudante: 2.3, funcao: 4.0, nota_individual: 4.6}
+  nota: "Se as notas individuais forem longas, criar folha separada de contributos."
 pre_textuais:
   indice: automatico
   lista_figuras: condicional
@@ -73,6 +82,11 @@ tabelas:
   alinhamento_texto: esquerda
   alinhamento_numeros: direita
   alinhamento_categorias: esquerda
+apoio_estudo:
+  resumo_curto_palavras: "60-90"
+  resumo_medio_palavras: "150-220"
+  resumo_longo_palavras: "350-600"
+  perguntas_respostas_documento_separado: sim
 figuras:
   largura_maxima: 0.92
   legenda_posicao: abaixo
