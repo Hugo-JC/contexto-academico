@@ -13,22 +13,19 @@ Word é a saída editável padrão. A composição deve ser feita com estilos e 
 7. Cabeçalho/rodapé e paginação, omitidos na capa quando apropriado.
 8. Quebras de secção para capa, pré-textuais, corpo e anexos quando necessário.
 
-## Regras de composição
+## Figuras e imagens
 
-- Capa institucional em página exclusiva.
-- Folha dos integrantes em página exclusiva; número estreito e nota individual com espaço suficiente.
-- Se a nota individual exceder 1–2 linhas por pessoa, usar folha separada de contributos.
-- Título de nível 1 começa em página nova quando for parte principal.
-- Títulos mantêm-se com o parágrafo seguinte.
-- Linhas viúvas e órfãs devem ser evitadas.
-- Não usar vários Enters para criar espaço.
-- Tabelas mantêm cabeçalho repetido, linhas não divididas e tamanho legível.
-- Atualizar índice, legendas, referências cruzadas e campos antes de exportar.
+- Planeia 0–3 imagens; por defeito, não ultrapassar 3.
+- Cada figura deve permanecer com a legenda, fonte e referência.
+- Dá espaço antes e depois da figura; não a encostes ao título ou ao parágrafo seguinte.
+- Usa uma imagem de capa apenas se representar o tema dominante e não competir com o título.
+- Atualiza a lista de figuras apenas quando o número de imagens justificar.
+- Verifica a prova a preto e branco e a leitura no telefone.
 
 ## Pacote de apoio
 
-Por defeito, o pacote de resumos, fichas individuais e perguntas/respostas deve ser um documento separado, não misturado no corpo do trabalho. Pode ser anexado apenas quando o professor pedir ou quando fizer sentido como material complementar.
+Por defeito, o pacote de resumos, fichas individuais e perguntas/respostas deve ser um documento separado, não misturado no corpo do trabalho.
 
 ## Fluxo de produção
 
-Conteúdo → arquitetura de páginas → escala tipográfica → tabelas/figuras → pacote de apoio → índice → revisão de paginação → revisão de impressão/PDF → entrega.
+Conteúdo → arquitetura de páginas → escala tipográfica → plano visual → tabelas/figuras → pacote de apoio → índice → revisão de paginação → revisão de impressão/PDF → entrega.

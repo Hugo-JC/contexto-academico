@@ -12,11 +12,14 @@
 - [ ] Objetivos e conclusão estão alinhados.
 - [ ] Não há placeholders nem afirmações sem decisão.
 
-## Fontes
+## Fontes e imagens
 - [ ] Dados, citações e paráfrases têm referência.
 - [ ] As fontes nacionais foram consideradas quando relevantes.
 - [ ] Nenhuma referência foi inventada.
-- [ ] URLs, datas, autores e títulos foram verificados.
+- [ ] Cada imagem tem número, legenda, fonte, licença e descrição alternativa.
+- [ ] Cada imagem é referida no texto e tem função clara.
+- [ ] O documento tem no máximo 3 imagens, salvo autorização explícita.
+- [ ] A seleção visual prioriza o tema dominante e não tenta ilustrar tudo.
 
 ## Escrita e ritmo
 - [ ] Cada parágrafo tem uma função clara.
@@ -29,7 +32,13 @@
 - [ ] Tabelas têm número/título acima, cabeçalhos claros e fonte/nota abaixo.
 - [ ] Números têm unidades, casas decimais e alinhamento coerentes.
 - [ ] O cabeçalho de tabelas longas repete-se e as linhas não são cortadas.
-- [ ] Nenhuma tabela foi reduzida abaixo do tamanho legível.
+- [ ] Nenhuma tabela ou figura foi reduzida abaixo do tamanho legível.
+
+## Pacote de apoio
+- [ ] Existem resumo curto, médio e longo quando o pacote foi pedido.
+- [ ] Cada estudante tem ficha individual coerente com a divisão real.
+- [ ] As perguntas têm respostas curtas e desenvolvidas.
+- [ ] O grupo praticou sem decorar mecanicamente.
 
 ## Visual/Word
 - [ ] Estilos nativos de títulos estão aplicados.
@@ -38,9 +47,3 @@
 - [ ] Títulos não ficam isolados no fundo da página.
 - [ ] Paginação e índice foram atualizados.
 - [ ] O ficheiro abre corretamente e o PDF, se exigido, foi verificado.
-
-## Grupo
-- [ ] Cada membro conhece problema, fontes, decisões e limitações.
-- [ ] A folha de integrantes reflete dados confirmados.
-- [ ] A apresentação foi ensaiada.
-- [ ] O uso de IA foi registado se necessário.

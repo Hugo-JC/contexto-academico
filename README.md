@@ -2,32 +2,29 @@
 
 > Contexto operacional para criar, investigar, escrever, formatar, estudar e apresentar documentos escolares e técnicos com IA.
 
-O **Contexto Académico** apoia sobretudo alunos do ensino médio/secundário em Angola, mas adapta-se ao Brasil, Portugal e outros contextos de língua portuguesa. Inclui um sistema editorial explícito e um pacote de apoio para transformar o trabalho escrito em compreensão e preparação oral.
+O **Contexto Académico** apoia sobretudo alunos do ensino médio/secundário em Angola, mas adapta-se ao Brasil, Portugal e outros contextos de língua portuguesa. Inclui um sistema editorial explícito, um pacote de apoio e um sistema visual controlado para usar imagens com propósito.
 
-## Novidades da versão 0.3
+## Novidades da versão 0.4
 
-- pacote separado de estudo e apresentação;
-- resumos curto, médio e longo;
-- fichas individuais por elemento do grupo;
-- banco de perguntas prováveis com respostas curtas e desenvolvidas;
-- escala tipográfica revista para leitura no telefone e impressão a preto e branco;
-- três níveis principais claramente distinguíveis: título, subtítulo e corpo;
-- coluna de número estreita na tabela de integrantes;
-- coluna flexível para nota/contributo individual;
-- folha separada de contributos quando a tabela ficaria apertada;
-- guia de layout e espaço respirável.
+- orçamento visual de 0, 1, 2 ou 3 imagens;
+- uma imagem como escolha normal, duas como média e três como limite por defeito;
+- prioridade para o tema dominante em trabalhos com vários temas;
+- referência, legenda, licença e descrição alternativa obrigatórias;
+- imagem de capa opcional e não decorativa;
+- plano visual preenchível;
+- regras de espaço para figuras, tabelas e legendas.
 
 ## Começar
 
 1. Anexa [`CONTEXTO_PRINCIPAL.md`](CONTEXTO_PRINCIPAL.md).
 2. Para composição, anexa [`FORMATACAO/ESTRUTURA_DOCUMENTO.md`](FORMATACAO/ESTRUTURA_DOCUMENTO.md), [`FORMATACAO/GUIA_DE_LAYOUT.md`](FORMATACAO/GUIA_DE_LAYOUT.md) e [`FORMATACAO/VARIAVEIS_TIPOGRAFICAS.yaml`](FORMATACAO/VARIAVEIS_TIPOGRAFICAS.yaml).
-3. Para perguntas, resumos e apresentação, anexa [`MODULOS/PACOTE_APOIO_ESTUDO.md`](MODULOS/PACOTE_APOIO_ESTUDO.md) e [`MODELOS/PACOTE_APOIO.md`](MODELOS/PACOTE_APOIO.md).
-4. Preenche [`MODELOS/BRIEFING_DO_TRABALHO.md`](MODELOS/BRIEFING_DO_TRABALHO.md).
-5. Pede primeiro enquadramento e planeamento; só depois redação.
+3. Para imagens, anexa [`MODULOS/IMAGENS_E_REFERENCIAS_VISUAIS.md`](MODULOS/IMAGENS_E_REFERENCIAS_VISUAIS.md) e [`MODELOS/PLANO_VISUAL.md`](MODELOS/PLANO_VISUAL.md).
+4. Para perguntas e resumos, anexa [`MODULOS/PACOTE_APOIO_ESTUDO.md`](MODULOS/PACOTE_APOIO_ESTUDO.md).
+5. Pede primeiro enquadramento, planeamento e plano visual; só depois redação.
 
-## Princípio editorial central
+## Princípio visual central
 
-> Um documento escolar deve ter uma arquitetura visível: capa limpa, identificação separada, conteúdo com hierarquia, espaço suficiente entre blocos, tabelas que ajudam a pensar e um pacote de apoio que prepara o aluno para explicar o que escreveu.
+> Uma imagem só entra quando melhora a compreensão, o contexto ou a orientação. O documento deve respirar; poucas imagens bem escolhidas são melhores do que uma página cheia de elementos.
 
 ## Mapa
 
@@ -35,7 +32,8 @@ O **Contexto Académico** apoia sobretudo alunos do ensino médio/secundário em
 - [`FORMATACAO/ESTRUTURA_DOCUMENTO.md`](FORMATACAO/ESTRUTURA_DOCUMENTO.md) — sequência física;
 - [`FORMATACAO/GUIA_DE_LAYOUT.md`](FORMATACAO/GUIA_DE_LAYOUT.md) — espaço e tabelas;
 - [`FORMATACAO/VARIAVEIS_TIPOGRAFICAS.yaml`](FORMATACAO/VARIAVEIS_TIPOGRAFICAS.yaml) — escala visual;
+- [`MODULOS/IMAGENS_E_REFERENCIAS_VISUAIS.md`](MODULOS/IMAGENS_E_REFERENCIAS_VISUAIS.md) — imagens e fontes visuais;
+- [`MODELOS/PLANO_VISUAL.md`](MODELOS/PLANO_VISUAL.md) — planeamento de figuras;
 - [`MODULOS/PACOTE_APOIO_ESTUDO.md`](MODULOS/PACOTE_APOIO_ESTUDO.md) — resumos e defesa;
-- [`MODELOS/PACOTE_APOIO.md`](MODELOS/PACOTE_APOIO.md) — modelo preenchível;
 - [`SAIDAS/WORD.md`](SAIDAS/WORD.md) — aplicação no Word;
 - [`MODELOS/CHECKLIST_FINAL.md`](MODELOS/CHECKLIST_FINAL.md) — auditoria.

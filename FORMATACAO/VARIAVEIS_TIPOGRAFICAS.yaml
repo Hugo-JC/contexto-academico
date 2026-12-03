@@ -34,9 +34,12 @@ composicao:
   espaco_titulo_conteudo_pt: 10
   espaco_subtitulo_conteudo_pt: 7
   espaco_entre_blocos_pt: 12
+  espaco_antes_figura_pt: 14
+  espaco_depois_figura_pt: 14
   evitar_linhas_viuvas: sim
   evitar_linhas_orfas: sim
   manter_titulo_com_proximo_paragrafo: sim
+  manter_figura_com_legenda: sim
   nao_usar_linhas_vazias_para_paginacao: sim
   quebra_antes_de_h1: sim
   alinhamento_vertical_capa: centro_aproximado
@@ -48,6 +51,7 @@ capa:
   incluir_titulo: sim
   incluir_subtitulo: opcional
   incluir_local_data: sim
+  imagem: "zero ou uma, apenas se representar o tema central e não competir com o título"
 folha_integrantes:
   pagina_exclusiva: sim
   incluir_titulo_do_trabalho: sim
@@ -64,6 +68,16 @@ pre_textuais:
   lista_tabelas: condicional
   resumo: condicional
   cada_elemento_em_pagina_propria: sim
+imagens:
+  minimo_recomendado: 1
+  quantidade_media: 2
+  maximo_por_defeito: 3
+  acima_do_maximo: "somente com pedido explícito ou necessidade técnica"
+  imagem_de_capa_maximo: 1
+  imagem_sem_funcao: proibida
+  referencia_obrigatoria: sim
+  licenca_obrigatoria: sim
+  texto_alternativo: sim
 tabelas:
   fonte: Aptos
   tamanho: 9.5
@@ -92,6 +106,7 @@ figuras:
   legenda_posicao: abaixo
   numeracao: sequencial
   fonte_posicao: abaixo_da_legenda
+  manter_com_legenda: sim
 codigo:
   fonte: Consolas
   tamanho: 9
@@ -102,3 +117,4 @@ regras:
   - "Definir a variável antes de a aplicar ao documento."
   - "Espaçamento é estrutural: não simular separação com linhas vazias."
   - "Uma tabela deve melhorar a comparação, não apenas decorar a página."
+  - "Uma imagem deve cumprir uma função de compreensão, contexto ou orientação."
