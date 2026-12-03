@@ -1,0 +1,38 @@
+perfil_padrao: escolar_formal
+unidade: pt
+pagina:
+  tamanho: A4
+  margens_cm: {superior: 2.5, inferior: 2.5, esquerda: 3.0, direita: 2.0}
+texto:
+  fonte: Aptos
+  tamanho: 11
+  peso: 400
+  cor: "#202124"
+  alinhamento: justificado
+  entrelinha: 1.15
+  espaco_depois: 6
+hierarquia:
+  titulo_documento: {tamanho: 20, peso: 700}
+  h1: {tamanho: 16, peso: 700, espaco_antes: 18, espaco_depois: 8}
+  h2: {tamanho: 13, peso: 700, espaco_antes: 14, espaco_depois: 6}
+  h3: {tamanho: 11, peso: 700, espaco_antes: 10, espaco_depois: 4}
+  legenda: {tamanho: 9, peso: 400}
+  cabecalho_rodape: {tamanho: 9, peso: 400}
+tabelas:
+  fonte: Aptos
+  tamanho: 9
+  cabecalho_peso: 700
+  borda_pt: 0.5
+  preenchimento_cm: 0.12
+figuras:
+  largura_maxima: 0.95
+  legenda_posicao: abaixo
+  numeracao: sequencial
+codigo:
+  fonte: Consolas
+  tamanho: 9
+  entrelinha: 1.0
+regras:
+  - "As instruções do professor substituem estas variáveis."
+  - "Não misturar estilos sem uma razão funcional."
+  - "Definir a variável antes de a aplicar ao documento."
